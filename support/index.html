@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesh Support</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" href="../img/icon-64.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><img src="../img/icon-180.png" alt="" width="72" height="72"><span class="wordmark">mesh</span></div>
+  <div class="maker">RABBIT HOLE TECHNOLOGIES</div>
+  <nav><a href="../">Home</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
+</header>
+
+<h1>Support</h1>
+
+<div class="card">
+  <p><strong>Get in touch.</strong> For a question, a problem or a request, <a href="https://github.com/Kahn-UX/mesh/issues">open an issue</a>. Say which Mac and which macOS version you have, and where you got Mesh (Mac App Store, Burrow, this site or Setapp).</p>
+  <p class="dim">If you use Burrow, its Logs page can save Mesh's recent log to a file. Attaching it helps a great deal.</p>
+</div>
+
+<h2>I don't see any dots</h2>
+<ul>
+  <li>Look for Mesh's icon in the menu bar and check the switch at the top of its menu is on. The hotkey ⌃⌥⌘M also turns Mesh on and off.</li>
+  <li>Check the display is switched on in the menu: Mesh can show on some displays and not others.</li>
+  <li>If Reveal is on (Settings › Dots › Reveal), the dots stay hidden until your pointer or a click wakes them. Turn it off, or raise At Rest on the Fade page.</li>
+  <li>Dots sit behind your windows. Hide your windows, or look at an empty part of the desktop.</li>
+  <li>Mesh pauses in full screen apps and on battery saver if you've asked it to (Settings › Machine).</li>
+</ul>
+
+<h2>Clicks don't ripple</h2>
+<p>Mesh needs permission to notice clicks on the desktop. Open System Settings › Privacy &amp; Security › Accessibility (or Input Monitoring, for the Mac App Store edition), switch on Mesh, then quit and reopen Mesh.</p>
+
+<h2>The dots don't move to my music</h2>
+<ul>
+  <li>Turn on Sound in Mesh's menu, and pick system audio or the microphone in Settings › Sound.</li>
+  <li>For system audio, allow Mesh in System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording. For the microphone, allow it under Microphone.</li>
+</ul>
+
+<h2>The weather is wrong or missing</h2>
+<p>Automatic weather needs Location for Mesh (System Settings › Privacy &amp; Security › Location Services) and an internet connection. It updates once an hour. You can also choose the weather by hand in Settings › Sky.</p>
+
+<h2>The dots are hard to see on my wallpaper</h2>
+<p>Turn on Fit Wallpaper in Settings › Color: dots darken over light parts of your wallpaper and lighten over dark ones. Raising Opacity in Mesh's menu helps too.</p>
+
+<h2>Saving looks</h2>
+<p>Settings › Tapes records your current look as a tape, and plays any tape back. The built-in tapes are always there to start from.</p>
+
+<h2 id="uninstall">Removing Mesh</h2>
+<ol>
+  <li>If you turned on Launch at Login, turn it off in Settings › Machine.</li>
+  <li>Quit Mesh from its menu.</li>
+  <li>Drag Mesh from Applications to the Trash. If you got it with Burrow, remove it from Burrow's Apps page instead.</li>
+  <li>To remove its settings too, delete <code>~/Library/Preferences/com.rabbithole.Mesh.plist</code>. For the Mac App Store edition, delete the folder <code>~/Library/Containers/com.rabbithole.Mesh</code>. For Setapp, uninstall it from Setapp.</li>
+  <li>If you installed the Mesh screen saver, open System Settings › Screen Saver, Control-click it and choose Delete, or delete <code>MeshScreenSaver.saver</code> from <code>~/Library/Screen Savers</code>.</li>
+  <li>If you use Burrow, its saved logs for Mesh are in <code>~/Library/Logs/Burrow</code>.</li>
+</ol>
+
+<h2>The purchase</h2>
+<ul>
+  <li>Mac App Store: restore it on a new Mac by signing in with the same Apple Account. Refunds are handled by Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+  <li>Direct and Burrow: see <a href="../terms/">Terms</a> for licences and refunds.</li>
+  <li>Setapp: Mesh is included in your Setapp subscription; Setapp handles billing.</li>
+</ul>
+
+<footer>
+  Mesh is made by Rabbit Hole Technologies.
+</footer>
+</main>
+</body>
+</html>

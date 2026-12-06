@@ -1,0 +1,31 @@
+:root { color-scheme: dark light; --bg: #0c0d10; --card: #16181d; --text: #eceef2; --dim: #9aa0ab; --accent: #ffc21a; --line: #262a31; }
+@media (prefers-color-scheme: light) { :root { --bg: #f6f6f8; --card: #ffffff; --text: #16181d; --dim: #5d6470; --accent: #a06f00; --line: #e2e4e9; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+header { margin-bottom: 32px; }
+.mark { display: flex; align-items: center; gap: 14px; }
+.mark img { display: block; width: 72px; height: 72px; }
+.wordmark { font: 800 44px/1 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; letter-spacing: -0.01em; color: var(--accent); }
+.maker { font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.24em; color: var(--dim); margin-top: 12px; }
+.sub { color: var(--dim); margin-top: 2px; }
+nav { margin-top: 16px; display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 28px; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 34px 0 8px; }
+p, li { color: var(--text); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin: 18px 0; }
+.dim { color: var(--dim); font-size: 15px; }
+ul { padding-left: 22px; }
+code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anywhere; }
+figure { margin: 18px 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+figcaption { color: var(--dim); font-size: 14px; margin-top: 6px; }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.shots figure { margin: 0; }
+@media (max-width: 560px) { .shots { grid-template-columns: minmax(0, 1fr); } }
+.get { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.get span { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; color: var(--dim); font-size: 15px; }
+.draft { border-color: var(--accent); }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
